@@ -2,26 +2,37 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-## Repository
+## What This Project Is
 
-GitHub: https://github.com/fulcrum90/Just-Clauding
+**Just Clauding** is a personal playground repo where web-based mini-games and experiments are built using vanilla HTML, CSS, and JavaScript. No frameworks, no build tools — every project is a single self-contained `.html` file that runs by opening it directly in a browser.
 
-## Git Workflow
+Current projects:
+- `tictactoe.html` — 2-player and vs-CPU Tic Tac Toe game with score tracking and win animations
 
-Always commit and push to GitHub automatically after creating or modifying files. Use clean, descriptive commit messages. No confirmation needed from the user.
+## Git Workflow (Always Follow This)
+
+After every file creation or modification, immediately commit and push to GitHub without asking the user for confirmation. Use clean, specific commit messages that describe what changed and why.
 
 ```bash
 git add <file>
-git commit -m "Short descriptive message"
+git commit -m "Descriptive message explaining the change"
 git push
 ```
 
-## Project Structure
+- Never skip committing after a change
+- Never ask the user whether to commit — just do it
+- Commit messages should be concise but meaningful (not "update file")
 
-This is a vanilla web project — no build tools, no package manager, no framework. Everything runs directly in the browser by opening the HTML file.
+## Repository
 
-- `tictactoe.html` — self-contained single-file game (HTML + CSS + JS inline)
+GitHub: https://github.com/fulcrum90/Just-Clauding
+Branch: `master`
+Remote: `origin`
 
 ## Architecture
 
-Each game/page is a **single self-contained HTML file** with embedded `<style>` and `<script>` blocks. There is no bundler, no server, and no external dependencies. Files can be opened directly in a browser (`start <file>.html` on Windows).
+Each project is a **single self-contained HTML file** with inline `<style>` and `<script>`. There are no dependencies, no package.json, no bundler, and no server. Open any file directly in a browser on Windows with:
+
+```bash
+start <filename>.html
+```
